@@ -3,4 +3,3 @@ This is the betaversion of the R-package blueprint, a tool to easy merge the dat
 The preliminary documentation can be downloaded here:
 https://github.com/mschwenzer/blueprint/raw/master/vignettes/blueprint.pdf
 
-Marc Schwenzer
